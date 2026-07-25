@@ -1,0 +1,12 @@
+paper/*.aux
+paper/*.fdb_latexmk
+paper/*.fls
+paper/*.log
+paper/*.out
+paper/*.synctex.gz
+paper/*.toc
+__pycache__/
+*.pyc
+.DS_Store
+dist/*
+!dist/.gitkeep

@@ -1,0 +1,126 @@
+\section{Introduction and main results}
+\label{sec:introduction}
+
+The Weil explicit formula balances an archimedean distribution, two residual
+pole terms, the complete prime-power measure, and a spectral sum over the
+nontrivial zeros \cite{Riemann1859,Weil1952}.  We apply it to one rigid test:
+the interaction of two reflected translates of a fixed smooth packet.  The
+packet and every transform convention are fixed in
+Section~\ref{sec:packet}.  No ground-state vector or limiting spectral
+operator enters the argument.
+
+For \(y>1/2\), put
+\[
+h_y^{\mathrm R}(x)=h(x-y),\qquad
+h_y^{\mathrm L}(x)=h(x+y),\qquad
+h_y^\pm=\frac{h_y^{\mathrm R}\pm h_y^{\mathrm L}}{\sqrt2}.
+\]
+The supports of the reflected translates are disjoint.  Define
+\[
+\Delta_h(y)=\qform[h_y^+]-\qform[h_y^-],
+\qquad
+\Qh(y)=\qform(h_y^{\mathrm R},h_y^{\mathrm L}).
+\]
+Write
+\[
+K_h=h*h,\qquad
+\Lh(w)=\int_{-1}^{1}K_h(r)e^{wr}\,dr
+\]
+and let
+\[
+dE(x)=\sum_{n\ge2}\Lambda(n)\delta_n-dx
+\]
+be the full Chebyshev error distribution.  The centered arithmetic
+interaction is
+\[
+\Ih(y)=
+-\int_0^\infty x^{-1/2}K_h(2y-\log x)\,dE(x).
+\]
+
+\begin{theorem}[Exact zero expansions]
+\label{thm:exact-expansion}
+For every \(y>1/2\),
+\begin{align}
+\Ih(y)
+={}&
+\sum_{\rho}^{\mathrm{dist}}m_\rho
+\Lh\left(\rho-\frac12\right)e^{2(\rho-1/2)y}
+\notag\\
+&+
+\sum_{n=1}^{\infty}
+\Lh\left(2n+\frac12\right)e^{-(4n+1)y},
+\label{eq:I-expansion}
+\end{align}
+where the first sum is over the distinct nontrivial zeros of \(\zeta\), and
+\(m_\rho\) is the exact multiplicity.  The archimedean and residual-pole
+terms cancel the complete second series.  Consequently
+\begin{equation}
+\boxed{
+\Qh(y)=
+\sum_{\rho}^{\mathrm{dist}}m_\rho
+\Lh\left(\rho-\frac12\right)e^{2(\rho-1/2)y}}
+\label{eq:zero-only}
+\end{equation}
+and
+\begin{equation}
+\boxed{\Delta_h(y)=2\Qh(y).}
+\label{eq:delta-zero-only}
+\end{equation}
+The zero series and every fixed real derivative converge absolutely and
+locally uniformly.  It therefore supplies a canonical real, even,
+\(C^\infty\) extension of \(\Qh\) to all \(y\in\R\).  For
+\(y\le1/2\), this extension is not asserted to be the physical interaction
+of overlapping packets.
+\end{theorem}
+
+\begin{theorem}[Exact exponential strip]
+\label{thm:strip-intro}
+For every fixed \(\kappa\ge0\),
+\[
+\boxed{
+\Qh(y)=O(e^{\kappa y})\quad(y\to+\infty)
+\quad\Longleftrightarrow\quad
+\Re\rho\le\frac12+\frac{\kappa}{2}
+\quad\text{for every nontrivial zero }\rho .}
+\]
+The non-strict boundary is part of the assertion.
+\end{theorem}
+
+\begin{corollary}[Scalar RH criteria]
+\label{thm:criterion-summary}
+Fix \(Y_0>1/2\).  The following are equivalent:
+\begin{enumerate}[label=\textup{(\roman*)}]
+\item the Riemann hypothesis;
+\item \(\Qh\) is bounded on \([Y_0,\infty)\);
+\item \(\Qh\in L^\infty(\R)\);
+\item for some \(A<\infty\), \(\Qh(y)=O((1+y)^A)\) on
+      \([Y_0,\infty)\);
+\item for every \(\varepsilon>0\), there are
+      \(C_\varepsilon,Y_\varepsilon<\infty\) such that
+      \[
+      |\Qh(y)|\le C_\varepsilon e^{\varepsilon y}
+      \quad(y\ge Y_\varepsilon);
+      \]
+\item
+      \[
+      \log(1+|\Qh(y)|)=o(y)\quad(y\to+\infty);
+      \]
+\item \(\Qh\) is a continuous positive-definite function on \(\R\).
+\end{enumerate}
+These equivalences are criteria only.  This paper does not prove that any
+one of items \textup{(ii)}--\textup{(vii)} holds unconditionally.
+\end{corollary}
+
+\begin{theorem}[Unconditional infinite oscillation]
+\label{thm:oscillation-intro}
+The functions \(\Ih\), \(\Qh\), and \(\Delta_h\) take strict positive
+and strict negative values arbitrarily far to the right.  Hence each has
+infinitely many disjoint sign-crossing intervals.  No claim is made that
+the intervening zeros are simple, isolated, or transverse.
+\end{theorem}
+
+The sign of the splitting has a precise but limited meaning:
+\(\Delta_h(y)<0\) favors the even trial packet at that separation, while
+\(\Delta_h(y)>0\) favors the odd one.  Theorem~\ref{thm:oscillation-intro}
+shows that neither parity is eventually preferred for this single packet.
+It says nothing about the parity of an actual semilocal ground state.

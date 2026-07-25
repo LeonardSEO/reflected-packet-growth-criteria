@@ -1,0 +1,62 @@
+\section{Positive definiteness and the RH criterion}
+\label{sec:positive-definiteness}
+
+\begin{proof}[Completion of Corollary~\ref{thm:criterion-summary}]
+Assume RH and write every distinct nontrivial zero as
+\(\rho=1/2+i\gamma\).  The autocorrelation identity and the frozen Fourier
+convention give
+\[
+\Lh(i\gamma)
+=\int_\R K_h(r)e^{i\gamma r}\,dr
+=|\widehat h(\gamma)|^2\ge0.
+\]
+Consequently
+\begin{equation}
+\nu_h
+=\sum_{\gamma}^{\mathrm{dist}}
+m_{1/2+i\gamma}|\widehat h(\gamma)|^2\delta_\gamma
+\label{eq:positive-measure}
+\end{equation}
+is a finite positive measure: its total mass equals the absolutely
+convergent sum in \eqref{eq:coefficient-l1}.  Conjugate zeros give symmetry.
+The zero expansion becomes
+\begin{equation}
+\Qh(y)=\int_\R e^{2ity}\,d\nu_h(t).
+\label{eq:bochner-representation}
+\end{equation}
+For arbitrary \(z_1,\ldots,z_n\in\C\) and
+\(y_1,\ldots,y_n\in\R\),
+\[
+\sum_{j,k=1}^n\overline{z_j}z_k\Qh(y_k-y_j)
+=
+\int_\R
+\left|\sum_{k=1}^nz_ke^{2ity_k}\right|^2d\nu_h(t)\ge0.
+\]
+Thus \(\Qh\) is continuous, bounded, real, even, and positive definite.
+No simplicity hypothesis on the zeros is used.  Critical zeros at
+\(\gamma\in4\pi\Z\setminus\{0\}\) may have zero weight; this does not affect
+positivity.
+
+Conversely, suppose the already continuous function \(\Qh\) is positive
+definite.  The \(2\times2\) Gram matrix at \(0\) and \(y\),
+\[
+\begin{pmatrix}
+\Qh(0)&\Qh(y)\\
+\Qh(-y)&\Qh(0)
+\end{pmatrix},
+\]
+is positive semidefinite.  Therefore
+\[
+|\Qh(y)|\le\Qh(0)\qquad(y\in\R).
+\]
+Global boundedness now implies RH by Section~\ref{sec:growth}.  This proves
+the final equivalence.
+\end{proof}
+
+\begin{remark}
+The measure \(\nu_h\) is introduced only under RH to prove one direction of
+an equivalence.  It is not inserted into a finite spectral model, and the
+argument does not establish RH.  The scalar criteria remain conditional
+tests until boundedness, quantified subexponential growth, or positive
+definiteness is proved by an independent argument.
+\end{remark}

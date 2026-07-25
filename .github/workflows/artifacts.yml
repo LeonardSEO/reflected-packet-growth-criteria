@@ -1,0 +1,40 @@
+name: Publication artifacts
+
+on:
+  push:
+    tags:
+      - "v1.0.0"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  assemble:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+      - uses: actions/setup-python@5fda3b95a4ea91299a34e894583c3862153e4b97
+        with:
+          python-version: "3.12"
+      - name: Verify frozen repository files
+        run: python scripts/verify_checksums.py
+      - name: Build deterministic release archives twice
+        run: |
+          python scripts/build_release_artifacts.py
+          cp dist/reflected-packet-growth-criteria-v1.0.0-SHA256SUMS /tmp/first-manifest
+          python scripts/build_release_artifacts.py
+          cmp /tmp/first-manifest dist/reflected-packet-growth-criteria-v1.0.0-SHA256SUMS
+      - name: Verify release artifacts
+        working-directory: dist
+        run: sha256sum -c reflected-packet-growth-criteria-v1.0.0-SHA256SUMS
+      - name: Upload release bundle
+        uses: actions/upload-artifact@043fb46d1a93c77aae656e7c1c64a875d1fc6a0a
+        with:
+          name: reflected-packet-growth-criteria-v1.0.0
+          path: |
+            dist/reflected-packet-growth-criteria-v1.0.0-paper.pdf
+            dist/reflected-packet-growth-criteria-v1.0.0-latex-source.tar.gz
+            dist/reflected-packet-growth-criteria-v1.0.0-source.tar.gz
+            dist/reflected-packet-growth-criteria-v1.0.0-SHA256SUMS
+          if-no-files-found: error

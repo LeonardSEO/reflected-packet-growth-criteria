@@ -1,0 +1,47 @@
+\section{Scope, provenance, and audit boundary}
+\label{sec:scope}
+
+The analytic conclusions concern one frozen packet only.  The exact
+off-axis nonvanishing in \eqref{eq:off-line-visible} is essential to the
+growth converses and need not hold for an arbitrary packet.  The physical
+preform identity is proved only for \(y>1/2\); elsewhere \(\Qh\) denotes
+the canonical real zero-series extension.  No complex-entire extension in
+the variable \(y\) is claimed.
+
+For a realization on the finite semilocal interval
+\([-\log\lambda,\log\lambda]\), the reflected packets fit only when
+\[
+y+\frac12\le\log\lambda.
+\]
+The present results therefore do not constitute a fixed-\(\lambda\)
+large-separation theorem, a cross-\(\lambda\) convergence theorem, or a
+statement about an actual semilocal ground state.  They do not prove
+determinant convergence, zero completeness, Weil positivity, or the
+Riemann hypothesis.
+
+The exact interaction and unconditional oscillation theorem first appeared
+in \cite{VanHemert2026}.  The present paper retains that frozen
+normalization, independently exposes the coefficient summability and
+tail-transform pole mechanism, and adds the exact exponential-strip theorem
+and its scalar RH corollaries.  The accompanying repository records the
+source snapshots and adversarial audits used in this extraction.
+
+The following points are deliberately explicit.
+\begin{enumerate}
+\item Every sum over nontrivial zeros is over distinct zeros, with
+      multiplicity \(m_\rho\) written exactly once.
+\item \(\Ih\) contains the trivial-zero series in
+      \eqref{eq:I-expansion}; \(\Qh\) is the complete interaction after
+      the archimedean and residual-pole cancellation and contains only
+      nontrivial zeros.
+\item The pole moment is denoted \(P_h=\int h(x)e^{x/2}\,dx\).  This avoids
+      collision with the different zeroth moment \(\int h\), used in other
+      transform contexts but not needed here.
+\item Quantified subexponential growth means a bound for every
+      \(\varepsilon>0\) on the full sufficiently large tail.  Neither one
+      fixed rate nor a subsequence bound is substituted for it.
+\item Infinite sign changes provide sign-crossing intervals, not simplicity
+      or transversality of their zeros.
+\item Numerical diagnostics in the earlier deposit are not load-bearing and
+      are not reproduced as proof evidence in this paper.
+\end{enumerate}

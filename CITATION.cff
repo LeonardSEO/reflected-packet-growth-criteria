@@ -1,0 +1,32 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite the article below."
+type: article
+title: "Reflected-Packet Weil Kernels: Zero Expansions, Growth Criteria, and Infinite Oscillation"
+version: 1.0.0
+date-released: 2026-07-25
+repository-code: "https://github.com/LeonardSEO/reflected-packet-growth-criteria"
+authors:
+  - family-names: "van Hemert"
+    given-names: "Leonard"
+abstract: >-
+  For one explicit reflected packet, this article proves an exact zero-only
+  Weil-kernel expansion, an exact exponential growth versus zero-strip
+  theorem, equivalent scalar criteria for the Riemann hypothesis, and an
+  unconditional infinite-oscillation theorem. The criteria do not prove RH.
+keywords:
+  - Riemann zeta function
+  - Weil explicit formula
+  - prime powers
+  - positive-definite functions
+  - oscillation theorem
+  - Laplace transform
+  - growth criteria
+references:
+  - type: article
+    title: "Reflected-Packet Interactions in the Semilocal Weil Form: An Exact Zero Expansion and Unconditional Infinite Oscillation"
+    authors:
+      - family-names: "van Hemert"
+        given-names: "Leonard"
+    year: 2026
+    version: 1.0.0
+    doi: 10.5281/zenodo.21512462
